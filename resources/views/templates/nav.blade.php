@@ -15,6 +15,12 @@
               </li>
           </ul>
           <!--end::Start Navbar Links-->
+          <li class="nav-item">
+              <a href="{{ url('products') }}" class="nav-link">
+                  <i class="nav-icon bi bi-circle"></i>
+                  <p>Products</p>
+              </a>
+          </li>
 
           <!--begin::Navbar Search-->
           <form
@@ -248,7 +254,7 @@
                           <li class="nav-item">
                               <a href="./widgets/cards.html" class="nav-link">
                                   <i class="nav-icon bi bi-circle"></i>
-                                  <p>Producks</p>
+                                  <p>Products</p>
                               </a>
                           </li>
                           <li class="nav-item">
